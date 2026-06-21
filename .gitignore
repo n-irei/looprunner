@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.tmp_*
+*.lock
+cost_log.jsonl
+logs/
+debug/
+output/

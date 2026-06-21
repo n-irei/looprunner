@@ -1,0 +1,9 @@
+{
+  "max_workers": 3,
+  "max_retries": 3,
+  "worker_model": "claude-opus-4-6",
+  "reviewer_model": "claude-sonnet-4-6",
+  "project_dir": "/home/nilab/projects/gocoo-sync",
+  "output_dir": "/home/nilab/trun/output",
+  "tasks": []
+}
